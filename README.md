@@ -1,6 +1,6 @@
 # Oshani Hewavitharane
 
-I'm a final-year Data Science student at NSBM. Most of my recent work is with language models: I've trained a small one from scratch, fine-tuned another, and built a RAG app and an agent that run locally with Ollama.
+I'm in the final year of a University of Plymouth Data Science degree at NSBM. Most of my recent work is with language models: I've trained a small one from scratch, fine-tuned another, and built a RAG app and an agent that run locally with Ollama.
 
 ## Projects
 
